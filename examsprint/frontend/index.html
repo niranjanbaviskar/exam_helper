@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExamSprint — AI Exam Preparation</title>
+  <meta name="description" content="AI-powered engineering exam preparation — question bank, micro notes, and PDF export.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/landing.css">
+  
+  <style>
+    .hidden { display: none !important; }
+    .page { min-height: 100vh; }
+  </style>
+</head>
+<body>
+  <!-- Landing Page (Full-width standalone view) -->
+  <div class="page" id="page-landing"></div>
+
+  <div class="app-shell hidden" id="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo" style="cursor:pointer" onclick="navigate('landing')" title="Back to Home">
+        <div class="sidebar-logo-icon">E</div>
+        <div class="sidebar-logo-text">Exam<span>Sprint</span></div>
+      </div>
+      
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a class="nav-item" data-page="landing">
+          <span class="icon">✨</span> Home
+        </a>
+        <a class="nav-item active" data-page="dashboard">
+          <span class="icon">🏠</span> Dashboard
+        </a>
+        <a class="nav-item" data-page="wizard">
+          <span class="icon">➕</span> New Preparation
+        </a>
+        
+        <div class="nav-label" style="margin-top:16px">Results</div>
+        <a class="nav-item" data-page="results">
+          <span class="icon">📋</span> Question Bank
+        </a>
+        <a class="nav-item" data-page="micro-notes">
+          <span class="icon">📇</span> Micro Notes
+        </a>
+        <a class="nav-item" data-page="export">
+          <span class="icon">📥</span> Export
+        </a>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div style="font-size:11px;color:var(--color-text-muted)">ExamSprint v1.0</div>
+        <div style="font-size:11px;color:var(--color-text-light);margin-top:2px">AI Exam Preparation</div>
+      </div>
+    </aside>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Mock mode / backend status banner -->
+      <div id="mock-banner" class="mock-banner" style="display:none">
+        ⚠️ Checking backend...
+      </div>
+
+      <!-- Dashboard Page -->
+      <div class="page" id="page-dashboard"></div>
+      
+      <!-- Wizard Page -->
+      <div class="page hidden" id="page-wizard"></div>
+      
+      <!-- Progress Page -->
+      <div class="page hidden" id="page-progress"></div>
+      
+      <!-- Results Page -->
+      <div class="page hidden" id="page-results"></div>
+      
+      <!-- Micro Notes Page -->
+      <div class="page hidden" id="page-micro-notes"></div>
+      
+      <!-- Export Page -->
+      <div class="page hidden" id="page-export"></div>
+    </main>
+  </div>
+  
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+  
+  <!-- Main App Script (ES Module) -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
+

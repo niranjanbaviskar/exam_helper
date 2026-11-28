@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Introduction to digital forensics & cyber security - sem 5 - Revision Cards</title>
+<style>
+  @page { size: A4 portrait; margin: 10mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; font-size: 10pt; color: #1a1a1a; background: white; }
+  .print-title { text-align: center; font-size: 12pt; font-weight: bold; padding: 4px; border-bottom: 1px solid #ccc; margin-bottom: 6px; }
+  .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .card { border: 1px solid #aaa; border-radius: 3px; padding: 5px 7px; min-height: 90.3mm;
+           page-break-inside: avoid; overflow: hidden; display: flex; flex-direction: column; }
+  .card-type-definition { border-top: 3px solid #3498db; }
+  .card-type-formula { border-top: 3px solid #9b59b6; background: #fefefe; }
+  .card-type-comparison { border-top: 3px solid #e67e22; }
+  .card-type-concept { border-top: 3px solid #27ae60; }
+  .card-type-steps { border-top: 3px solid #e74c3c; }
+  .card-type-key_points { border-top: 3px solid #1abc9c; }
+  .card-type-exam_qa { border-top: 3px solid #34495e; }
+  .card-title { font-size: 11pt; font-weight: bold; color: #2c3e50; border-bottom: 1px solid #eee;
+                 padding-bottom: 3px; margin-bottom: 4px; line-height: 1.3; }
+  .card-type-label { font-size: 7.5pt; color: #999; text-transform: uppercase; letter-spacing: 0.5px;
+                      margin-bottom: 3px; }
+  .card-body { flex: 1; font-size: 10pt; line-height: 1.4; }
+  .section-heading { font-weight: bold; color: #34495e; margin-top: 3px; font-size: calc(10pt - 0.5pt); }
+  .bullet-list { list-style: none; padding: 0; }
+  .bullet-list li::before { content: "• "; color: #3498db; }
+  .bullet-list li { margin-bottom: 1px; }
+  .steps-list { list-style: none; padding: 0; counter-reset: steps; }
+  .steps-list li { counter-increment: steps; margin-bottom: 2px; }
+  .steps-list li::before { content: counter(steps) ". "; color: #e74c3c; font-weight: bold; }
+  .formula-text { background: #f0f0ff; padding: 3px 5px; border-radius: 2px; font-family: monospace;
+                   font-size: calc(10pt - 0.5pt); word-break: break-all; }
+  .memory-tip { font-size: 8pt; color: #666; font-style: italic; border-top: 1px dashed #ddd;
+                 margin-top: 4px; padding-top: 3px; }
+  .definition-text { font-style: italic; color: #333; }
+  .cut-line { display: none; }
+  @media print {
+    .print-title { display: block; }
+    .cards-grid { page-break-after: always; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="print-title">Introduction to digital forensics & cyber security - sem 5 — Revision Cards</div>
+<div class="cards-grid">
+<div class="card card-type-exam_qa">
+  <div class="card-type-label">Exam Qa</div>
+  <div class="card-title">Purpose & Scope of the Course</div>
+  <div class="card-body"><ul class="bullet-list"><li>Defines digital forensics and cyber security</li><li>Explores the relationship between technical investigation and legal processes</li><li>Highlights modern challenges such as cloud forensics and AI‑driven attacks</li></ul></div>
+  
+</div>
+<div class="card card-type-key_points">
+  <div class="card-type-label">Key Points</div>
+  <div class="card-title">Motivation for Studying Digital Forensics</div>
+  <div class="card-body"><div class="section-heading">Why the Unit Matters</div><ul class="bullet-list"><li>Rising cyber‑crime incidents demand skilled investigators</li><li>Legal reforms (BNSS, BSA) increase demand for admissible digital evidence</li><li>Cross‑disciplinary knowledge bridges IT, law, and investigative science</li></ul></div>
+  
+</div>
+<div class="card card-type-comparison">
+  <div class="card-type-label">Comparison</div>
+  <div class="card-title">Forensic Science vs. Criminalistics</div>
+  <div class="card-body"><ul class="bullet-list"><li>Forensic Science: broad scope, includes DNA, chemistry, digital analysis, anthropology, etc.</li><li>Criminalistics: subset focused on practical crime‑scene techniques (e.g., fingerprinting, ballistics)</li><li>Criminalistics deals mainly with evidence collection; forensic science also interprets, validates, and presents findings in court</li></ul></div>
+  
+</div>
+<div class="card card-type-concept">
+  <div class="card-type-label">Concept</div>
+  <div class="card-title">Four Pillars of Modern Forensic Practice</div>
+  <div class="card-body"><div class="section-heading">1. Application of Science</div><ul class="bullet-list"><li>Rigorous methodology, reproducibility, peer‑reviewed techniques</li></ul><div class="section-heading">2. Evidence Analysis</div><ul class="bullet-list"><li>Collection, preservation, examination, interpretation</li></ul><div class="section-heading">3. Legal Context</div><ul class="bullet-list"><li>Chain of custody, admissibility, courtroom testimony</li></ul><div class="section-heading">4. Diverse Fields</div><ul class="bullet-list"><li>DNA, toxicology, digital forensics, botany, anthropology, etc.</li></ul></div>
+  
+</div>
+<div class="card card-type-key_points">
+  <div class="card-type-label">Key Points</div>
+  <div class="card-title">Emerging Trends Shaping Forensic Science</div>
+  <div class="card-body"><div class="section-heading">Infrastructure Investment</div><ul class="bullet-list"><li>Government funding for high‑throughput labs and AI‑enabled analysis platforms</li></ul><div class="section-heading">Digital Evidence Recognition</div><ul class="bullet-list"><li>Standardised metadata schemas, blockchain‑based provenance</li></ul><div class="section-heading">Specialised Education</div><ul class="bullet-list"><li>New MSc programmes in cyber‑forensics, AI‑assisted document verification</li></ul></div>
+  
+</div>
+<div class="card card-type-concept">
+  <div class="card-type-label">Concept</div>
+  <div class="card-title">AI Model Development for Signature Verification</div>
+  <div class="card-body"><div class="section-heading">Model Pipeline</div><ul class="bullet-list"><li>Data acquisition → preprocessing (binarisation, normalization)</li><li>Feature extraction (CNN, Siamese networks)</li><li>Training with contrastive loss, validation on forged signatures</li></ul><div class="section-heading">Legal & Copyright Impact</div><ul class="bullet-list"><li>Software copyright protects proprietary verification algorithms</li><li>AI‑driven tools are admissible under BSA if provenance and reliability are documented</li></ul></div>
+  <div class='memory-tip'>💡 Think: DATA → FEATURES → TRAIN → VERIFY</div>
+</div>
+<div class="card card-type-concept">
+  <div class="card-type-label">Concept</div>
+  <div class="card-title">Using Moss and Plant Material as Evidence</div>
+  <div class="card-body"><ul class="bullet-list"><li>Moss species have limited geographic distribution – useful for location‑linking</li><li>DNA barcoding of plant tissue provides a genetic fingerprint</li><li>Expands the evidentiary toolbox beyond traditional biological traces</li></ul></div>
+  
+</div>
+<div class="card card-type-comparison">
+  <div class="card-type-label">Comparison</div>
+  <div class="card-title">Government vs. Private Forensic Roles</div>
+  <div class="card-body"><div class="section-heading">Government Recruiters</div><ul class="bullet-list"><li>CBI, NIA, State Police Forensic Units, CSIR‑IICT</li><li>Focus on criminal investigations, national security</li></ul><div class="section-heading">Private Sector</div><ul class="bullet-list"><li>Consultancy firms, cyber‑security companies, independent labs</li><li>Specialisations: e‑discovery, incident response, AI‑based document analysis</li></ul></div>
+  <div class='memory-tip'>💡 Gov = law‑enforcement; Private = client‑driven services</div>
+</div>
+<div class="card card-type-exam_qa">
+  <div class="card-type-label">Exam Qa</div>
+  <div class="card-title">Impact of BNSS, BSA on Digital Forensics in India</div>
+  <div class="card-body"><ul class="bullet-list"><li>BNSS mandates forensic examination for offences with ≥7‑year imprisonment, expanding case load for labs</li><li>BNSS broadens citizen‑security provisions, prompting deeper cyber‑crime investigations</li><li>BSA modernises admissibility rules: digital evidence must be authenticated, complete, reliable, and believable</li><li>Standardised evidence formats reduce disputes and speed up trial proceedings</li></ul></div>
+  
+</div>
+</div>
+<div class="cards-grid">
+<div class="card card-type-definition">
+  <div class="card-type-label">Definition</div>
+  <div class="card-title">Classification of Evidence</div>
+  <div class="card-body"><ul class="bullet-list"><li>Real Evidence – physical objects (e.g., weapon, hard drive)</li><li>Testimonial Evidence – statements from witnesses or experts</li><li>Hearsay Evidence – out‑of‑court statements offered for truth, generally inadmissible unless an exception applies</li></ul></div>
+  
+</div>
+<div class="card card-type-exam_qa">
+  <div class="card-type-label">Exam Qa</div>
+  <div class="card-title">Admissibility Criteria for Evidence</div>
+  <div class="card-body"><ul class="bullet-list"><li>Relevance – evidence must make a fact more or less probable</li><li>Authentication – must be shown to be what it purports to be</li><li>Completeness – must present the full context, not a selective excerpt</li><li>Reliability – chain of custody and integrity must be unquestioned</li><li>Believability – presented in a manner understandable to the trier of fact</li><li>BSA updates digital evidence rules, emphasizing integrity of metadata and hash verification</li></ul></div>
+  
+</div>
+<div class="card card-type-definition">
+  <div class="card-type-label">Definition</div>
+  <div class="card-title">Licensed Certifying Authority (CA)</div>
+  <div class="card-body"><div class="definition-text">A Licensed Certifying Authority is an entity authorised by the Controller of Certifying Authorities (CCA) to issue digital certificates that bind a public key to an individual's identity.</div><ul class="bullet-list"><li>Ensures non‑repudiation and integrity of electronic documents</li><li>Certificates are required for e‑filings, secure communications, and digital signatures in court</li></ul></div>
+  
+</div>
+<div class="card card-type-concept">
+  <div class="card-type-label">Concept</div>
+  <div class="card-title">Roles of RFSL and CFSL</div>
+  <div class="card-body"><div class="section-heading">Regional Forensic Science Laboratory (RFSL)</div><ul class="bullet-list"><li>Provides forensic services to a specific state/region</li><li>Handles case backlogs, supports local police investigations</li></ul><div class="section-heading">Central Forensic Science Laboratory (CFSL)</div><ul class="bullet-list"><li>National‑level facility with advanced instrumentation</li><li>Specialises in high‑complexity analyses (e.g., DNA sequencing, cyber forensics)</li></ul></div>
+  <div class='memory-tip'>💡 RFSL = local support; CFSL = national expertise</div>
+</div>
+<div class="card card-type-exam_qa">
+  <div class="card-type-label">Exam Qa</div>
+  <div class="card-title">Silk Road Investigation – Key Forensic Highlights</div>
+  <div class="card-body"><ul class="bullet-list"><li>Seizure of Tor‑hidden service server and wallet addresses</li><li>Blockchain analysis traced Bitcoin transactions to identify the operator (Ross Ulbricht)</li><li>Metadata from seized laptops linked pseudonyms to real identities</li><li>Demonstrated importance of network forensics and cryptocurrency tracing</li></ul></div>
+  
+</div>
+<div class="card card-type-key_points">
+  <div class="card-type-label">Key Points</div>
+  <div class="card-title">Essential Qualities for Effective Forensic Scientists</div>
+  <div class="card-body"><ul class="bullet-list"><li>Scientific expertise – mastery of analytical techniques and instrumentation</li><li>Objectivity – unbiased interpretation, adherence to protocols</li><li>Communication – ability to convey complex findings clearly in reports and courtroom testimony</li><li>Ethical integrity – respect for privacy, chain of custody, and legal obligations</li></ul></div>
+  
+</div>
+<div class="card" style="border: 1px dashed #eee; background: #fafafa;"></div>
+<div class="card" style="border: 1px dashed #eee; background: #fafafa;"></div>
+<div class="card" style="border: 1px dashed #eee; background: #fafafa;"></div>
+</div>
+</body>
+</html>

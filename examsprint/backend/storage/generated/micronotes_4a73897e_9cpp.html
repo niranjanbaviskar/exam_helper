@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>digital forensics & cyber security - sem 5 final exam - Revision Cards</title>
+<style>
+  @page { size: A4 portrait; margin: 10mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; font-size: 10pt; color: #1a1a1a; background: white; }
+  .print-title { text-align: center; font-size: 12pt; font-weight: bold; padding: 4px; border-bottom: 1px solid #ccc; margin-bottom: 6px; }
+  .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .card { border: 1px solid #aaa; border-radius: 3px; padding: 5px 7px; min-height: 90.3mm;
+           page-break-inside: avoid; overflow: hidden; display: flex; flex-direction: column; }
+  .card-type-definition { border-top: 3px solid #3498db; }
+  .card-type-formula { border-top: 3px solid #9b59b6; background: #fefefe; }
+  .card-type-comparison { border-top: 3px solid #e67e22; }
+  .card-type-concept { border-top: 3px solid #27ae60; }
+  .card-type-steps { border-top: 3px solid #e74c3c; }
+  .card-type-key_points { border-top: 3px solid #1abc9c; }
+  .card-type-exam_qa { border-top: 3px solid #34495e; }
+  .card-title { font-size: 11pt; font-weight: bold; color: #2c3e50; border-bottom: 1px solid #eee;
+                 padding-bottom: 3px; margin-bottom: 4px; line-height: 1.3; }
+  .card-type-label { font-size: 7.5pt; color: #999; text-transform: uppercase; letter-spacing: 0.5px;
+                      margin-bottom: 3px; }
+  .card-body { flex: 1; font-size: 10pt; line-height: 1.4; }
+  .section-heading { font-weight: bold; color: #34495e; margin-top: 3px; font-size: calc(10pt - 0.5pt); }
+  .bullet-list { list-style: none; padding: 0; }
+  .bullet-list li::before { content: "• "; color: #3498db; }
+  .bullet-list li { margin-bottom: 1px; }
+  .steps-list { list-style: none; padding: 0; counter-reset: steps; }
+  .steps-list li { counter-increment: steps; margin-bottom: 2px; }
+  .steps-list li::before { content: counter(steps) ". "; color: #e74c3c; font-weight: bold; }
+  .formula-text { background: #f0f0ff; padding: 3px 5px; border-radius: 2px; font-family: monospace;
+                   font-size: calc(10pt - 0.5pt); word-break: break-all; }
+  .memory-tip { font-size: 8pt; color: #666; font-style: italic; border-top: 1px dashed #ddd;
+                 margin-top: 4px; padding-top: 3px; }
+  .definition-text { font-style: italic; color: #333; }
+  .cut-line { display: none; }
+  @media print {
+    .print-title { display: block; }
+    .cards-grid { page-break-after: always; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="print-title">digital forensics & cyber security - sem 5 final exam — Revision Cards</div>
+<div class="cards-grid">
+</div>
+</body>
+</html>
